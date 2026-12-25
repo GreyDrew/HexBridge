@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=HexBridge
+GenericName=Hex Editor
+Comment=Hex editor, binary analysis toolkit
+Exec=HexBridge %F
+Icon=hexbridge
+Terminal=false
+Categories=Development;Utility;
+Keywords=hex;binary;reverse engineering;
+MimeType=application/octet-stream;
+StartupWMClass=HexBridge

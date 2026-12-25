@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="app-16.png">icons/app-16.png</file>
+        <file alias="app-24.png">icons/app-24.png</file>
+        <file alias="app-32.png">icons/app-32.png</file>
+        <file alias="app-48.png">icons/app-48.png</file>
+        <file alias="app-64.png">icons/app-64.png</file>
+        <file alias="app-128.png">icons/app-128.png</file>
+        <file alias="app-256.png">icons/app-256.png</file>
+        <file alias="app-512.png">icons/app-512.png</file>
+        <file alias="status-clean-16.png">icons/status-clean-16.png</file>
+        <file alias="status-clean-32.png">icons/status-clean-32.png</file>
+        <file alias="status-modified-16.png">icons/status-modified-16.png</file>
+        <file alias="status-modified-32.png">icons/status-modified-32.png</file>
+    </qresource>
+</RCC>

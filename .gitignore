@@ -1,0 +1,34 @@
+# Build output
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+CMakeUserPresets.json
+*.obj
+*.o
+*.pdb
+*.exe
+
+# Rust (commit Cargo.lock: this is an application)
+/engine/target/
+/core_engine/target/
+/cli/target/
+
+# Left behind only if a save is interrupted
+*.hexbridge.tmp
+
+# Qt / IDE / OS
+*.user
+*.autosave
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test run log
+hexbridge-test.log
+dist/
+/dist

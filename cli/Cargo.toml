@@ -1,0 +1,22 @@
+[package]
+name = "hexbridge_cli"
+version = "1.0.0"
+edition = "2021"
+description = "hxb-cli: a command-line hex toolkit (dump, find, patch, diff, strings, info, hash, carve)"
+publish = false
+
+[lib]
+name = "hexbridge_cli"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hxb-cli"
+path = "src/main.rs"
+
+[dependencies]
+hexbridge_engine = { path = "../engine" }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

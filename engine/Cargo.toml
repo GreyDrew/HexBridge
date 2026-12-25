@@ -1,0 +1,9 @@
+[package]
+name = "hexbridge_engine"
+version = "1.0.0"
+edition = "2021"
+description = "Pure-Rust hex editing, analysis engine shared by the HexBridge GUI and the hxb-cli CLI"
+publish = false
+
+# No dependencies on purpose: this crate must stay trivially buildable and testable.
+[dependencies]

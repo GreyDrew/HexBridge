@@ -1,0 +1,22 @@
+[package]
+name = "hexbridge_core"
+version = "1.0.0"
+edition = "2021"
+description = "cxx bridge exposing the HexBridge engine to the Qt UI"
+publish = false
+
+[lib]
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+capstone = "0.13"
+cxx = "1.0"
+hexbridge_engine = { path = "../engine" }
+
+[build-dependencies]
+cxx-build = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="HexBridge: hex editor and binary analysis toolkit" font-family="ui-monospace,'Cascadia Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#252a31"/><stop offset="1" stop-color="#15171b"/></linearGradient>
+<linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dce8f5" stop-opacity=".13"/><stop offset="1" stop-color="#dce8f5" stop-opacity=".04"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe0ff" stop-opacity="0"/><stop offset="1" stop-color="#bfe0ff" stop-opacity=".12"/></linearGradient>
+<filter id="blur" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="46"/></filter>
+<clipPath id="c"><rect width="1200" height="420" rx="14"/></clipPath>
+</defs>
+<style>.hit{animation:h 6s ease-in-out infinite}@keyframes h{0%,100%{opacity:.25}50%{opacity:.9}}@media (prefers-reduced-motion:reduce){.move{display:none}.hit{animation:none;opacity:.6}}</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="420" fill="url(#bg)"/>
+<circle cx="1040" cy="60" r="110" fill="#ffab2e" opacity=".16" filter="url(#blur)"/>
+<circle cx="120" cy="400" r="130" fill="#7fb2e5" opacity=".16" filter="url(#blur)"/>
+
+<text x="28" y="42" font-size="14" fill="#66788c">00000000</text>
+<text x="136" y="42" font-size="15" fill="#8fa3ba" opacity=".34">A5</text>
+<text x="179" y="42" font-size="15" fill="#8fa3ba" opacity=".34">4D</text>
+<text x="222" y="42" font-size="15" fill="#8fa3ba" opacity=".34">CA</text>
+<text x="265" y="42" font-size="15" fill="#8fa3ba" opacity=".34">18</text>
+<text x="308" y="42" font-size="15" fill="#8fa3ba" opacity=".34">25</text>
+<text x="351" y="42" font-size="15" fill="#8fa3ba" opacity=".34">30</text>
+<text x="394" y="42" font-size="15" fill="#8fa3ba" opacity=".34">BB</text>
+<text x="437" y="42" font-size="15" fill="#8fa3ba" opacity=".34">1D</text>
+<text x="492" y="42" font-size="15" fill="#8fa3ba" opacity=".34">6D</text>
+<text x="535" y="42" font-size="15" fill="#8fa3ba" opacity=".34">13</text>
+<text x="578" y="42" font-size="15" fill="#8fa3ba" opacity=".34">2C</text>
+<text x="621" y="42" font-size="15" fill="#8fa3ba" opacity=".34">DE</text>
+<text x="664" y="42" font-size="15" fill="#8fa3ba" opacity=".34">D6</text>
+<text x="707" y="42" font-size="15" fill="#8fa3ba" opacity=".34">23</text>
+<text x="750" y="42" font-size="15" fill="#8fa3ba" opacity=".34">7B</text>
+<text x="793" y="42" font-size="15" fill="#8fa3ba" opacity=".34">2E</text>
+<text x="848" y="42" font-size="15" fill="#8fa3ba" opacity=".34">D9</text>
+<text x="891" y="42" font-size="15" fill="#8fa3ba" opacity=".34">1E</text>
+<text x="934" y="42" font-size="15" fill="#8fa3ba" opacity=".34">3F</text>
+<text x="977" y="42" font-size="15" fill="#8fa3ba" opacity=".34">72</text>
+<text x="1020" y="42" font-size="15" fill="#8fa3ba" opacity=".34">1F</text>
+<text x="1063" y="42" font-size="15" fill="#8fa3ba" opacity=".34">CB</text>
+<text x="1106" y="42" font-size="15" fill="#8fa3ba" opacity=".34">19</text>
+<text x="1149" y="42" font-size="15" fill="#8fa3ba" opacity=".34">71</text>
+<text x="28" y="86" font-size="14" fill="#66788c">00000010</text>
+<rect class="hit" x="131" y="70" width="30" height="22" rx="3" fill="#ffab2e" opacity=".3"/>
+<text x="136" y="86" font-size="15" fill="#ffc466">4D</text>
+<rect class="hit" x="174" y="70" width="30" height="22" rx="3" fill="#ffab2e" opacity=".3"/>
+<text x="179" y="86" font-size="15" fill="#ffc466">5A</text>
+<text x="222" y="86" font-size="15" fill="#8fa3ba" opacity=".34">94</text>
+<text x="265" y="86" font-size="15" fill="#8fa3ba" opacity=".34">D6</text>
+<text x="308" y="86" font-size="15" fill="#8fa3ba" opacity=".34">49</text>
+<text x="351" y="86" font-size="15" fill="#8fa3ba" opacity=".34">3C</text>
+<text x="394" y="86" font-size="15" fill="#8fa3ba" opacity=".34">9D</text>
+<text x="437" y="86" font-size="15" fill="#8fa3ba" opacity=".34">5C</text>
+<text x="492" y="86" font-size="15" fill="#8fa3ba" opacity=".34">34</text>
+<text x="535" y="86" font-size="15" fill="#8fa3ba" opacity=".34">60</text>
+<text x="578" y="86" font-size="15" fill="#8fa3ba" opacity=".34">BE</text>
+<text x="621" y="86" font-size="15" fill="#8fa3ba" opacity=".34">31</text>
+<text x="664" y="86" font-size="15" fill="#8fa3ba" opacity=".34">20</text>
+<text x="707" y="86" font-size="15" fill="#8fa3ba" opacity=".34">1E</text>
+<text x="750" y="86" font-size="15" fill="#8fa3ba" opacity=".34">69</text>
+<text x="793" y="86" font-size="15" fill="#8fa3ba" opacity=".34">FE</text>
+<text x="848" y="86" font-size="15" fill="#8fa3ba" opacity=".34">DA</text>
+<text x="891" y="86" font-size="15" fill="#8fa3ba" opacity=".34">A0</text>
+<text x="934" y="86" font-size="15" fill="#8fa3ba" opacity=".34">EE</text>
+<text x="977" y="86" font-size="15" fill="#8fa3ba" opacity=".34">E8</text>
+<text x="1020" y="86" font-size="15" fill="#8fa3ba" opacity=".34">B9</text>
+<text x="1063" y="86" font-size="15" fill="#8fa3ba" opacity=".34">99</text>
+<text x="1106" y="86" font-size="15" fill="#8fa3ba" opacity=".34">7F</text>
+<text x="1149" y="86" font-size="15" fill="#8fa3ba" opacity=".34">5C</text>
+<text x="28" y="130" font-size="14" fill="#66788c">00000020</text>
+<text x="136" y="130" font-size="15" fill="#8fa3ba" opacity=".34">7C</text>
+<text x="179" y="130" font-size="15" fill="#8fa3ba" opacity=".34">29</text>
+<text x="222" y="130" font-size="15" fill="#8fa3ba" opacity=".34">99</text>
+<text x="265" y="130" font-size="15" fill="#8fa3ba" opacity=".34">FD</text>
+<text x="308" y="130" font-size="15" fill="#8fa3ba" opacity=".34">AF</text>
+<text x="351" y="130" font-size="15" fill="#8fa3ba" opacity=".34">E5</text>
+<text x="394" y="130" font-size="15" fill="#8fa3ba" opacity=".34">93</text>
+<text x="437" y="130" font-size="15" fill="#8fa3ba" opacity=".34">25</text>
+<text x="492" y="130" font-size="15" fill="#8fa3ba" opacity=".34">3C</text>
+<text x="535" y="130" font-size="15" fill="#8fa3ba" opacity=".34">D6</text>
+<text x="578" y="130" font-size="15" fill="#8fa3ba" opacity=".34">54</text>
+<text x="621" y="130" font-size="15" fill="#8fa3ba" opacity=".34">AF</text>
+<text x="664" y="130" font-size="15" fill="#8fa3ba" opacity=".34">4D</text>
+<text x="707" y="130" font-size="15" fill="#8fa3ba" opacity=".34">FA</text>
+<text x="750" y="130" font-size="15" fill="#8fa3ba" opacity=".34">D7</text>
+<text x="793" y="130" font-size="15" fill="#8fa3ba" opacity=".34">14</text>
+<text x="848" y="130" font-size="15" fill="#8fa3ba" opacity=".34">27</text>
+<text x="891" y="130" font-size="15" fill="#8fa3ba" opacity=".34">A0</text>
+<text x="934" y="130" font-size="15" fill="#8fa3ba" opacity=".34">AE</text>
+<text x="977" y="130" font-size="15" fill="#8fa3ba" opacity=".34">B3</text>
+<text x="1020" y="130" font-size="15" fill="#8fa3ba" opacity=".34">FE</text>
+<text x="1063" y="130" font-size="15" fill="#8fa3ba" opacity=".34">E9</text>
+<text x="1106" y="130" font-size="15" fill="#8fa3ba" opacity=".34">23</text>
+<text x="1149" y="130" font-size="15" fill="#8fa3ba" opacity=".34">2F</text>
+<text x="28" y="174" font-size="14" fill="#66788c">00000030</text>
+<text x="136" y="174" font-size="15" fill="#8fa3ba" opacity=".34">8A</text>
+<text x="179" y="174" font-size="15" fill="#8fa3ba" opacity=".34">F2</text>
+<text x="222" y="174" font-size="15" fill="#8fa3ba" opacity=".34">21</text>
+<text x="265" y="174" font-size="15" fill="#8fa3ba" opacity=".34">1F</text>
+<text x="308" y="174" font-size="15" fill="#8fa3ba" opacity=".34">9E</text>
+<text x="351" y="174" font-size="15" fill="#8fa3ba" opacity=".34">E4</text>
+<text x="394" y="174" font-size="15" fill="#8fa3ba" opacity=".34">91</text>
+<text x="437" y="174" font-size="15" fill="#8fa3ba" opacity=".34">C5</text>
+<text x="492" y="174" font-size="15" fill="#8fa3ba" opacity=".34">B1</text>
+<text x="535" y="174" font-size="15" fill="#8fa3ba" opacity=".34">0B</text>
+<text x="578" y="174" font-size="15" fill="#8fa3ba" opacity=".34">EC</text>
+<text x="621" y="174" font-size="15" fill="#8fa3ba" opacity=".34">B5</text>
+<text x="664" y="174" font-size="15" fill="#8fa3ba" opacity=".34">56</text>
+<text x="707" y="174" font-size="15" fill="#8fa3ba" opacity=".34">3B</text>
+<text x="750" y="174" font-size="15" fill="#8fa3ba" opacity=".34">FC</text>
+<text x="793" y="174" font-size="15" fill="#8fa3ba" opacity=".34">1E</text>
+<text x="848" y="174" font-size="15" fill="#8fa3ba" opacity=".34">6F</text>
+<text x="891" y="174" font-size="15" fill="#8fa3ba" opacity=".34">93</text>
+<text x="934" y="174" font-size="15" fill="#8fa3ba" opacity=".34">42</text>
+<text x="977" y="174" font-size="15" fill="#8fa3ba" opacity=".34">7E</text>
+<text x="1020" y="174" font-size="15" fill="#8fa3ba" opacity=".34">CB</text>
+<text x="1063" y="174" font-size="15" fill="#8fa3ba" opacity=".34">C8</text>
+<text x="1106" y="174" font-size="15" fill="#8fa3ba" opacity=".34">FE</text>
+<text x="1149" y="174" font-size="15" fill="#8fa3ba" opacity=".34">29</text>
+<text x="28" y="218" font-size="14" fill="#66788c">00000040</text>
+<text x="136" y="218" font-size="15" fill="#8fa3ba" opacity=".34">55</text>
+<text x="179" y="218" font-size="15" fill="#8fa3ba" opacity=".34">E5</text>
+<text x="222" y="218" font-size="15" fill="#8fa3ba" opacity=".34">CD</text>
+<text x="265" y="218" font-size="15" fill="#8fa3ba" opacity=".34">8E</text>
+<text x="308" y="218" font-size="15" fill="#8fa3ba" opacity=".34">46</text>
+<text x="351" y="218" font-size="15" fill="#8fa3ba" opacity=".34">DC</text>
+<text x="394" y="218" font-size="15" fill="#8fa3ba" opacity=".34">8E</text>
+<text x="437" y="218" font-size="15" fill="#8fa3ba" opacity=".34">D4</text>
+<text x="492" y="218" font-size="15" fill="#8fa3ba" opacity=".34">B7</text>
+<text x="535" y="218" font-size="15" fill="#8fa3ba" opacity=".34">C2</text>
+<text x="578" y="218" font-size="15" fill="#8fa3ba" opacity=".34">76</text>
+<text x="621" y="218" font-size="15" fill="#8fa3ba" opacity=".34">4D</text>
+<text x="664" y="218" font-size="15" fill="#8fa3ba" opacity=".34">2A</text>
+<text x="707" y="218" font-size="15" fill="#8fa3ba" opacity=".34">5A</text>
+<text x="750" y="218" font-size="15" fill="#8fa3ba" opacity=".34">4D</text>
+<text x="793" y="218" font-size="15" fill="#8fa3ba" opacity=".34">76</text>
+<text x="848" y="218" font-size="15" fill="#8fa3ba" opacity=".34">77</text>
+<text x="891" y="218" font-size="15" fill="#8fa3ba" opacity=".34">06</text>
+<text x="934" y="218" font-size="15" fill="#8fa3ba" opacity=".34">F8</text>
+<text x="977" y="218" font-size="15" fill="#8fa3ba" opacity=".34">5D</text>
+<text x="1020" y="218" font-size="15" fill="#8fa3ba" opacity=".34">86</text>
+<text x="1063" y="218" font-size="15" fill="#8fa3ba" opacity=".34">90</text>
+<text x="1106" y="218" font-size="15" fill="#8fa3ba" opacity=".34">02</text>
+<text x="1149" y="218" font-size="15" fill="#8fa3ba" opacity=".34">4A</text>
+<text x="28" y="262" font-size="14" fill="#66788c">00000050</text>
+<text x="136" y="262" font-size="15" fill="#8fa3ba" opacity=".34">D6</text>
+<text x="179" y="262" font-size="15" fill="#8fa3ba" opacity=".34">BD</text>
+<text x="222" y="262" font-size="15" fill="#8fa3ba" opacity=".34">A3</text>
+<text x="265" y="262" font-size="15" fill="#8fa3ba" opacity=".34">40</text>
+<text x="308" y="262" font-size="15" fill="#8fa3ba" opacity=".34">1B</text>
+<text x="351" y="262" font-size="15" fill="#8fa3ba" opacity=".34">E9</text>
+<text x="394" y="262" font-size="15" fill="#8fa3ba" opacity=".34">C8</text>
+<text x="437" y="262" font-size="15" fill="#8fa3ba" opacity=".34">CB</text>
+<text x="492" y="262" font-size="15" fill="#8fa3ba" opacity=".34">CC</text>
+<text x="535" y="262" font-size="15" fill="#8fa3ba" opacity=".34">C9</text>
+<text x="578" y="262" font-size="15" fill="#8fa3ba" opacity=".34">35</text>
+<text x="621" y="262" font-size="15" fill="#8fa3ba" opacity=".34">F6</text>
+<text x="664" y="262" font-size="15" fill="#8fa3ba" opacity=".34">CD</text>
+<text x="707" y="262" font-size="15" fill="#8fa3ba" opacity=".34">1F</text>
+<text x="750" y="262" font-size="15" fill="#8fa3ba" opacity=".34">61</text>
+<text x="793" y="262" font-size="15" fill="#8fa3ba" opacity=".34">22</text>
+<text x="848" y="262" font-size="15" fill="#8fa3ba" opacity=".34">6A</text>
+<rect class="hit" x="886" y="246" width="30" height="22" rx="3" fill="#ffab2e" opacity=".3"/>
+<text x="891" y="262" font-size="15" fill="#ffc466">7F</text>
+<rect class="hit" x="929" y="246" width="30" height="22" rx="3" fill="#ffab2e" opacity=".3"/>
+<text x="934" y="262" font-size="15" fill="#ffc466">45</text>
+<rect class="hit" x="972" y="246" width="30" height="22" rx="3" fill="#ffab2e" opacity=".3"/>
+<text x="977" y="262" font-size="15" fill="#ffc466">4C</text>
+<rect class="hit" x="1015" y="246" width="30" height="22" rx="3" fill="#ffab2e" opacity=".3"/>
+<text x="1020" y="262" font-size="15" fill="#ffc466">46</text>
+<text x="1063" y="262" font-size="15" fill="#8fa3ba" opacity=".34">1A</text>
+<text x="1106" y="262" font-size="15" fill="#8fa3ba" opacity=".34">34</text>
+<text x="1149" y="262" font-size="15" fill="#8fa3ba" opacity=".34">00</text>
+<text x="28" y="306" font-size="14" fill="#66788c">00000060</text>
+<text x="136" y="306" font-size="15" fill="#8fa3ba" opacity=".34">4D</text>
+<text x="179" y="306" font-size="15" fill="#8fa3ba" opacity=".34">33</text>
+<text x="222" y="306" font-size="15" fill="#8fa3ba" opacity=".34">BA</text>
+<text x="265" y="306" font-size="15" fill="#8fa3ba" opacity=".34">0D</text>
+<text x="308" y="306" font-size="15" fill="#8fa3ba" opacity=".34">24</text>
+<text x="351" y="306" font-size="15" fill="#8fa3ba" opacity=".34">6A</text>
+<text x="394" y="306" font-size="15" fill="#8fa3ba" opacity=".34">C0</text>
+<text x="437" y="306" font-size="15" fill="#8fa3ba" opacity=".34">4C</text>
+<text x="492" y="306" font-size="15" fill="#8fa3ba" opacity=".34">81</text>
+<text x="535" y="306" font-size="15" fill="#8fa3ba" opacity=".34">B1</text>
+<text x="578" y="306" font-size="15" fill="#8fa3ba" opacity=".34">BA</text>
+<text x="621" y="306" font-size="15" fill="#8fa3ba" opacity=".34">F2</text>
+<text x="664" y="306" font-size="15" fill="#8fa3ba" opacity=".34">3E</text>
+<text x="707" y="306" font-size="15" fill="#8fa3ba" opacity=".34">3B</text>
+<text x="750" y="306" font-size="15" fill="#8fa3ba" opacity=".34">F9</text>
+<text x="793" y="306" font-size="15" fill="#8fa3ba" opacity=".34">EE</text>
+<text x="848" y="306" font-size="15" fill="#8fa3ba" opacity=".34">F5</text>
+<text x="891" y="306" font-size="15" fill="#8fa3ba" opacity=".34">F7</text>
+<text x="934" y="306" font-size="15" fill="#8fa3ba" opacity=".34">9F</text>
+<text x="977" y="306" font-size="15" fill="#8fa3ba" opacity=".34">2B</text>
+<text x="1020" y="306" font-size="15" fill="#8fa3ba" opacity=".34">49</text>
+<text x="1063" y="306" font-size="15" fill="#8fa3ba" opacity=".34">34</text>
+<text x="1106" y="306" font-size="15" fill="#8fa3ba" opacity=".34">AF</text>
+<text x="1149" y="306" font-size="15" fill="#8fa3ba" opacity=".34">87</text>
+<text x="28" y="350" font-size="14" fill="#66788c">00000070</text>
+<text x="136" y="350" font-size="15" fill="#8fa3ba" opacity=".34">F5</text>
+<text x="179" y="350" font-size="15" fill="#8fa3ba" opacity=".34">52</text>
+<text x="222" y="350" font-size="15" fill="#8fa3ba" opacity=".34">0B</text>
+<text x="265" y="350" font-size="15" fill="#8fa3ba" opacity=".34">69</text>
+<text x="308" y="350" font-size="15" fill="#8fa3ba" opacity=".34">B9</text>
+<text x="351" y="350" font-size="15" fill="#8fa3ba" opacity=".34">4B</text>
+<text x="394" y="350" font-size="15" fill="#8fa3ba" opacity=".34">0D</text>
+<text x="437" y="350" font-size="15" fill="#8fa3ba" opacity=".34">98</text>
+<text x="492" y="350" font-size="15" fill="#8fa3ba" opacity=".34">2E</text>
+<text x="535" y="350" font-size="15" fill="#8fa3ba" opacity=".34">85</text>
+<text x="578" y="350" font-size="15" fill="#8fa3ba" opacity=".34">BB</text>
+<text x="621" y="350" font-size="15" fill="#8fa3ba" opacity=".34">55</text>
+<text x="664" y="350" font-size="15" fill="#8fa3ba" opacity=".34">B6</text>
+<text x="707" y="350" font-size="15" fill="#8fa3ba" opacity=".34">72</text>
+<text x="750" y="350" font-size="15" fill="#8fa3ba" opacity=".34">A8</text>
+<text x="793" y="350" font-size="15" fill="#8fa3ba" opacity=".34">72</text>
+<text x="848" y="350" font-size="15" fill="#8fa3ba" opacity=".34">63</text>
+<text x="891" y="350" font-size="15" fill="#8fa3ba" opacity=".34">7A</text>
+<text x="934" y="350" font-size="15" fill="#8fa3ba" opacity=".34">CD</text>
+<text x="977" y="350" font-size="15" fill="#8fa3ba" opacity=".34">74</text>
+<text x="1020" y="350" font-size="15" fill="#8fa3ba" opacity=".34">66</text>
+<text x="1063" y="350" font-size="15" fill="#8fa3ba" opacity=".34">FC</text>
+<text x="1106" y="350" font-size="15" fill="#8fa3ba" opacity=".34">B6</text>
+<text x="1149" y="350" font-size="15" fill="#8fa3ba" opacity=".34">0E</text>
+<text x="28" y="394" font-size="14" fill="#66788c">00000080</text>
+<text x="136" y="394" font-size="15" fill="#8fa3ba" opacity=".34">0E</text>
+<text x="179" y="394" font-size="15" fill="#8fa3ba" opacity=".34">8F</text>
+<text x="222" y="394" font-size="15" fill="#8fa3ba" opacity=".34">F1</text>
+<text x="265" y="394" font-size="15" fill="#8fa3ba" opacity=".34">84</text>
+<text x="308" y="394" font-size="15" fill="#8fa3ba" opacity=".34">63</text>
+<text x="351" y="394" font-size="15" fill="#8fa3ba" opacity=".34">B0</text>
+<text x="394" y="394" font-size="15" fill="#8fa3ba" opacity=".34">E4</text>
+<text x="437" y="394" font-size="15" fill="#8fa3ba" opacity=".34">B2</text>
+<text x="492" y="394" font-size="15" fill="#8fa3ba" opacity=".34">BA</text>
+<text x="535" y="394" font-size="15" fill="#8fa3ba" opacity=".34">29</text>
+<text x="578" y="394" font-size="15" fill="#8fa3ba" opacity=".34">70</text>
+<text x="621" y="394" font-size="15" fill="#8fa3ba" opacity=".34">34</text>
+<text x="664" y="394" font-size="15" fill="#8fa3ba" opacity=".34">74</text>
+<text x="707" y="394" font-size="15" fill="#8fa3ba" opacity=".34">F0</text>
+<text x="750" y="394" font-size="15" fill="#8fa3ba" opacity=".34">64</text>
+<text x="793" y="394" font-size="15" fill="#8fa3ba" opacity=".34">AC</text>
+<text x="848" y="394" font-size="15" fill="#8fa3ba" opacity=".34">68</text>
+<text x="891" y="394" font-size="15" fill="#8fa3ba" opacity=".34">F7</text>
+<text x="934" y="394" font-size="15" fill="#8fa3ba" opacity=".34">00</text>
+<text x="977" y="394" font-size="15" fill="#8fa3ba" opacity=".34">F5</text>
+<text x="1020" y="394" font-size="15" fill="#8fa3ba" opacity=".34">B0</text>
+<text x="1063" y="394" font-size="15" fill="#8fa3ba" opacity=".34">2B</text>
+<text x="1106" y="394" font-size="15" fill="#8fa3ba" opacity=".34">3D</text>
+<text x="1149" y="394" font-size="15" fill="#8fa3ba" opacity=".34">C6</text>
+<rect class="move" x="0" y="-90" width="1200" height="90" fill="url(#scan)"><animate attributeName="y" values="-90;420" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="250" y="104" width="700" height="212" rx="10" fill="#1d2127" opacity=".86"/>
+<rect x="250" y="104" width="700" height="212" rx="10" fill="url(#ice)" stroke="#cfe2f7" stroke-opacity=".28"/>
+<rect x="250" y="138" width="4" height="144" fill="#ffab2e"/>
+<text x="600" y="202" text-anchor="middle" font-size="76" font-weight="700" letter-spacing="2" fill="#eef5fc">HexBridge</text>
+<text x="600" y="245" text-anchor="middle" font-size="22" fill="#ffc466">hex editor + binary analysis toolkit</text>
+<text x="600" y="284" text-anchor="middle" font-size="17" fill="#a9bbce">Rust engine, Qt 6 interface, command line</text>
+<g class="move"><g><g transform="scale(1.25)" fill="none" stroke="#ffab2e" stroke-width="1.6" stroke-linecap="round"><path d="M-6 0 L-9 -13 L-12 -17"><animateTransform attributeName="transform" type="rotate" values="-9 -6 0;9 -6 0;-9 -6 0" dur=".5s" begin="0s" repeatCount="indefinite"/></path><path d="M-6 0 L-9 13 L-12 17"><animateTransform attributeName="transform" type="rotate" values="-9 -6 0;9 -6 0;-9 -6 0" dur=".5s" begin="0s" repeatCount="indefinite"/></path><path d="M0 0 L0 -13 L0 -17"><animateTransform attributeName="transform" type="rotate" values="-9 0 0;9 0 0;-9 0 0" dur=".5s" begin="0.17s" repeatCount="indefinite"/></path><path d="M0 0 L0 13 L0 17"><animateTransform attributeName="transform" type="rotate" values="-9 0 0;9 0 0;-9 0 0" dur=".5s" begin="0.17s" repeatCount="indefinite"/></path><path d="M6 0 L9 -13 L12 -17"><animateTransform attributeName="transform" type="rotate" values="-9 6 0;9 6 0;-9 6 0" dur=".5s" begin="0.33s" repeatCount="indefinite"/></path><path d="M6 0 L9 13 L12 17"><animateTransform attributeName="transform" type="rotate" values="-9 6 0;9 6 0;-9 6 0" dur=".5s" begin="0.33s" repeatCount="indefinite"/></path>
+<polygon points="-12,0 -6,-7 6,-7 12,0 6,7 -6,7" fill="#1b1e23"/><path d="M-5 0H7M12 0l7 -5M12 0l7 5"/><circle cx="-4" cy="0" r="2" fill="#ffab2e"/></g>
+<animateMotion dur="26s" begin="0s" repeatCount="indefinite" rotate="auto" path="M-40 64 H330 q22 0 22 22 V86 q0 0 22 0 H820 q22 0 22 -22 T900 20 H1240"/></g></g>
+<g class="move"><g><g transform="scale(1.05)" fill="none" stroke="#ffab2e" stroke-width="1.6" stroke-linecap="round"><path d="M-6 0 L-9 -13 L-12 -17"><animateTransform attributeName="transform" type="rotate" values="-9 -6 0;9 -6 0;-9 -6 0" dur=".5s" begin="0s" repeatCount="indefinite"/></path><path d="M-6 0 L-9 13 L-12 17"><animateTransform attributeName="transform" type="rotate" values="-9 -6 0;9 -6 0;-9 -6 0" dur=".5s" begin="0s" repeatCount="indefinite"/></path><path d="M0 0 L0 -13 L0 -17"><animateTransform attributeName="transform" type="rotate" values="-9 0 0;9 0 0;-9 0 0" dur=".5s" begin="0.17s" repeatCount="indefinite"/></path><path d="M0 0 L0 13 L0 17"><animateTransform attributeName="transform" type="rotate" values="-9 0 0;9 0 0;-9 0 0" dur=".5s" begin="0.17s" repeatCount="indefinite"/></path><path d="M6 0 L9 -13 L12 -17"><animateTransform attributeName="transform" type="rotate" values="-9 6 0;9 6 0;-9 6 0" dur=".5s" begin="0.33s" repeatCount="indefinite"/></path><path d="M6 0 L9 13 L12 17"><animateTransform attributeName="transform" type="rotate" values="-9 6 0;9 6 0;-9 6 0" dur=".5s" begin="0.33s" repeatCount="indefinite"/></path>
+<polygon points="-12,0 -6,-7 6,-7 12,0 6,7 -6,7" fill="#1b1e23"/><path d="M-5 0H7M12 0l7 -5M12 0l7 5"/><circle cx="-4" cy="0" r="2" fill="#ffab2e"/></g>
+<animateMotion dur="31s" begin="-9s" repeatCount="indefinite" rotate="auto" path="M1240 350 H930 q-22 0 -22 22 t-22 22 H420 q-22 0 -22 -22 t-22 -22 H-40"/></g></g>
+<g class="move"><g><g transform="scale(0.95)" fill="none" stroke="#ffab2e" stroke-width="1.6" stroke-linecap="round"><path d="M-6 0 L-9 -13 L-12 -17"><animateTransform attributeName="transform" type="rotate" values="-9 -6 0;9 -6 0;-9 -6 0" dur=".5s" begin="0s" repeatCount="indefinite"/></path><path d="M-6 0 L-9 13 L-12 17"><animateTransform attributeName="transform" type="rotate" values="-9 -6 0;9 -6 0;-9 -6 0" dur=".5s" begin="0s" repeatCount="indefinite"/></path><path d="M0 0 L0 -13 L0 -17"><animateTransform attributeName="transform" type="rotate" values="-9 0 0;9 0 0;-9 0 0" dur=".5s" begin="0.17s" repeatCount="indefinite"/></path><path d="M0 0 L0 13 L0 17"><animateTransform attributeName="transform" type="rotate" values="-9 0 0;9 0 0;-9 0 0" dur=".5s" begin="0.17s" repeatCount="indefinite"/></path><path d="M6 0 L9 -13 L12 -17"><animateTransform attributeName="transform" type="rotate" values="-9 6 0;9 6 0;-9 6 0" dur=".5s" begin="0.33s" repeatCount="indefinite"/></path><path d="M6 0 L9 13 L12 17"><animateTransform attributeName="transform" type="rotate" values="-9 6 0;9 6 0;-9 6 0" dur=".5s" begin="0.33s" repeatCount="indefinite"/></path>
+<polygon points="-12,0 -6,-7 6,-7 12,0 6,7 -6,7" fill="#1b1e23"/><path d="M-5 0H7M12 0l7 -5M12 0l7 5"/><circle cx="-4" cy="0" r="2" fill="#ffab2e"/></g>
+<animateMotion dur="19s" begin="-4s" repeatCount="indefinite" rotate="auto" path="M1090 -40 V150 q0 22 -22 22 H1020 q-22 0 -22 22 V250 q0 22 22 22 H1130 V460"/></g></g>
+</g><rect x=".5" y=".5" width="1199" height="419" rx="14" fill="none" stroke="#cfe2f7" stroke-opacity=".2"/></svg>

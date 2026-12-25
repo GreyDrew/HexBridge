@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  rust:
+    name: Rust crates (fmt, clippy, test)
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: |
+            engine
+            core_engine
+            cli
+      - run: cargo fmt --manifest-path engine/Cargo.toml --check
+      - run: cargo fmt --manifest-path cli/Cargo.toml --check
+      - run: cargo fmt --manifest-path core_engine/Cargo.toml --check
+      - run: cargo clippy --manifest-path engine/Cargo.toml --all-targets
+      - run: cargo clippy --manifest-path cli/Cargo.toml --all-targets
+      - run: cargo test --manifest-path engine/Cargo.toml
+      - run: cargo test --manifest-path cli/Cargo.toml
+      - run: cargo clippy --manifest-path core_engine/Cargo.toml --all-targets
+      - run: cargo test --manifest-path core_engine/Cargo.toml
+  shellquote:
+    name: ShellQuote unit test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -std=c++17 -Wall -Wextra -o shellquote_test ui_layer/tests/shellquote_test.cpp && ./shellquote_test
+
+  app:
+    name: Full build (Linux)
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install Qt 6
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y qt6-base-dev libgl1-mesa-dev
+      - run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build --parallel
+      - run: ctest --test-dir build --output-on-failure

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.sceneitnow.hexbridge</id>
+  <name>HexBridge</name>
+  <summary>Hex editor, binary analysis toolkit</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer_name>Theophelus Chirambiwa</developer_name>
+  <description>
+    <p>HexBridge edits binary files of any size, with insert and delete, undo and redo, search and replace with wildcards and regular expressions, a data inspector, binary templates, a disassembler, hashes, entropy, strings and indicator extraction, file carving, rule scanning and analysis reports.</p>
+  </description>
+  <launchable type="desktop-id">hexbridge.desktop</launchable>
+  <provides><binary>HexBridge</binary></provides>
+  <categories><category>Development</category><category>Utility</category></categories>
+  <content_rating type="oars-1.1"/>
+</component>
